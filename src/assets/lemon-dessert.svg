@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FBDABB"/>
+  <ellipse cx="200" cy="235" rx="160" ry="40" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="232" rx="135" ry="30" fill="#F3F1EC"/>
+  <polygon points="95,225 305,225 305,110 95,150" fill="#F6E3A1"/>
+  <polygon points="95,190 305,190 305,172 95,182" fill="#F4CE14"/>
+  <polygon points="95,158 305,158 305,140 95,165" fill="#F4CE14"/>
+  <polygon points="95,150 305,110 305,96 95,138" fill="#FFFDF6"/>
+  <polygon points="305,96 305,225 335,212 335,90" fill="#E9CF83"/>
+  <polygon points="305,96 335,90 120,134 95,138" fill="#FFFFFF" opacity=".8"/>
+  <g transform="translate(230 92)">
+    <circle r="30" fill="#F4CE14"/>
+    <circle r="24" fill="#FBEA7A"/>
+    <g stroke="#F4CE14" stroke-width="3">
+      <path d="M0 -24 V24"/><path d="M-24 0 H24"/><path d="M-17 -17 L17 17"/><path d="M-17 17 L17 -17"/>
+    </g>
+    <circle r="4" fill="#F4CE14"/>
+  </g>
+  <g fill="#3F8A3A">
+    <ellipse cx="270" cy="72" rx="16" ry="7" transform="rotate(-35 270 72)"/>
+    <ellipse cx="285" cy="85" rx="14" ry="6" transform="rotate(10 285 85)"/>
+  </g>
+</svg>

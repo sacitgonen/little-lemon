@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#EDEFEE"/>
+  <rect x="20" y="60" width="360" height="190" rx="26" fill="#A86E3F"/>
+  <rect x="20" y="60" width="360" height="190" rx="26" fill="none" stroke="#8A5730" stroke-width="4"/>
+  <g stroke="#94603A" stroke-width="2" opacity=".6">
+    <path d="M40 110 H360"/><path d="M40 160 H360"/><path d="M40 210 H360"/>
+  </g>
+  <g>
+    <rect x="45" y="95" width="100" height="120" rx="30" fill="#C98B3E"/>
+    <rect x="52" y="102" width="86" height="106" rx="26" fill="#EBC27D"/>
+    <rect x="150" y="85" width="100" height="125" rx="30" fill="#C98B3E"/>
+    <rect x="157" y="92" width="86" height="111" rx="26" fill="#EBC27D"/>
+    <rect x="255" y="95" width="100" height="120" rx="30" fill="#C98B3E"/>
+    <rect x="262" y="102" width="86" height="106" rx="26" fill="#EBC27D"/>
+  </g>
+  <g fill="#D63C2F">
+    <rect x="65" y="115" width="16" height="16" rx="3" transform="rotate(15 73 123)"/>
+    <rect x="95" y="130" width="18" height="16" rx="3" transform="rotate(-10 104 138)"/>
+    <rect x="70" y="160" width="16" height="15" rx="3" transform="rotate(25 78 167)"/>
+    <rect x="105" y="175" width="15" height="15" rx="3"/>
+    <rect x="170" y="110" width="17" height="16" rx="3" transform="rotate(-15 178 118)"/>
+    <rect x="205" y="125" width="18" height="16" rx="3" transform="rotate(10 214 133)"/>
+    <rect x="180" y="155" width="16" height="16" rx="3" transform="rotate(30 188 163)"/>
+    <rect x="212" y="170" width="16" height="15" rx="3"/>
+    <rect x="280" y="120" width="17" height="16" rx="3" transform="rotate(20 288 128)"/>
+    <rect x="315" y="135" width="16" height="15" rx="3" transform="rotate(-20 323 142)"/>
+    <rect x="285" y="170" width="16" height="16" rx="3"/>
+    <rect x="318" y="178" width="15" height="14" rx="3" transform="rotate(12 325 185)"/>
+  </g>
+  <g fill="#3F8A3A">
+    <ellipse cx="100" cy="150" rx="12" ry="6" transform="rotate(-30 100 150)"/>
+    <ellipse cx="200" cy="140" rx="13" ry="6" transform="rotate(25 200 140)"/>
+    <ellipse cx="305" cy="155" rx="12" ry="6" transform="rotate(-20 305 155)"/>
+  </g>
+</svg>
